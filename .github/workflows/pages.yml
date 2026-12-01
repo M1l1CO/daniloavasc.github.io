@@ -36,6 +36,10 @@ jobs:
         working-directory: V2
         run: npm ci
 
+      - name: Check profile data is consistent
+        working-directory: V2
+        run: npm run profile:check
+
       - name: Build Angular site
         working-directory: V2
         run: npm run build -- --base-href /daniloavasc.github.io/
