@@ -70,9 +70,9 @@ const ROLE_EN = {
   'DXC Technology': 'IT Support Analyst',
 };
 
-// Datas validadas por empresa. Necessárias porque profile.json ainda traz
-// "Período a confirmar" (XP, encerrada em out/2026) e só o ano final
-// (Vidalink, dez/2023). Empresas novas têm a data derivada de period.en.
+// Datas validadas por empresa (formato curto que o parser reconhece).
+// Vidalink traz só o ano final em profile.json; as demais derivariam de
+// period.en, mas o mapa garante o formato exato já validado.
 const PERIOD_EN = {
   'Banco ASA': 'Oct 2026 - Present',
   'XP Inc.': 'Sep 2025 - Oct 2026',
@@ -202,7 +202,13 @@ for (const item of profile.experience) {
   addParagraph(item.company, 'company');
   addParagraph(ROLE_EN[item.company] ?? item.role.en, 'title');
   addParagraph(PERIOD_EN[item.company] ?? derivePeriod(item.period.en), 'date');
-  if (item.description?.pt) addParagraph(item.description.pt, 'body');
+  // Bullets curtos e escaneáveis (highlights de profile.json); descrição
+  // corrida só como fallback para experiências sem highlights.
+  if (item.highlights?.pt?.length) {
+    for (const bullet of item.highlights.pt) addParagraph(`- ${bullet}`, 'body');
+  } else if (item.description?.pt) {
+    addParagraph(item.description.pt, 'body');
+  }
 }
 
 addParagraph('Projects', 'h');

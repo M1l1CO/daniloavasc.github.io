@@ -372,6 +372,113 @@ const translations: Record<string, Translation> = {
     en: 'Fraud prevention, distributed systems, and continuous delivery.',
     es: 'Prevención del fraude, sistemas distribuidos y entrega continua.',
   },
+  "Sistemas de crédito e operações financeiras, do backend ao frontend: APIs .NET (Dapper, SQL Server), Angular e integração entre serviços.": {
+    pt: "Sistemas de crédito e operações financeiras, do backend ao frontend: APIs .NET (Dapper, SQL Server), Angular e integração entre serviços.",
+    en: "Credit and financial-operations systems, backend to frontend: .NET APIs (Dapper, SQL Server), Angular, and service integration.",
+    es: "Sistemas de crédito y operaciones financieras, del backend al frontend: API .NET (Dapper, SQL Server), Angular e integración entre servicios.",
+  },
+  "Validações e mensagens reutilizáveis nos fluxos de propostas de crédito, sem duplicação entre serviço legado e novo módulo.": {
+    pt: "Validações e mensagens reutilizáveis nos fluxos de propostas de crédito, sem duplicação entre serviço legado e novo módulo.",
+    en: "Reusable validations and messages in credit-proposal flows, with no duplication between the legacy service and the new module.",
+    es: "Validaciones y mensajes reutilizables en los flujos de propuestas de crédito, sin duplicación entre el servicio heredado y el nuevo módulo.",
+  },
+  "Catálogo de códigos de recusa com log estruturado e runbook de suporte para identificar a causa sem abrir chamado.": {
+    pt: "Catálogo de códigos de recusa com log estruturado e runbook de suporte para identificar a causa sem abrir chamado.",
+    en: "Refusal-code catalog with structured logging and a support runbook to identify causes without opening a ticket.",
+    es: "Catálogo de códigos de rechazo con registro estructurado y runbook de soporte para identificar la causa sin abrir un ticket.",
+  },
+  "Testes automatizados e 22 cenários de teste documentados para o QA, com critérios de aceite claros.": {
+    pt: "Testes automatizados e 22 cenários de teste documentados para o QA, com critérios de aceite claros.",
+    en: "Automated tests and 22 documented QA test scenarios, with clear acceptance criteria.",
+    es: "Pruebas automatizadas y 22 escenarios de prueba documentados para QA, con criterios de aceptación claros.",
+  },
+  "Pipelines no Azure DevOps, releases e deploy em Kubernetes, com foco em operabilidade e redução de retrabalho.": {
+    pt: "Pipelines no Azure DevOps, releases e deploy em Kubernetes, com foco em operabilidade e redução de retrabalho.",
+    en: "Azure DevOps pipelines, releases, and Kubernetes deployments, focused on operability and reducing rework.",
+    es: "Pipelines en Azure DevOps, releases y despliegue en Kubernetes, con foco en la operabilidad y la reducción del retrabajo.",
+  },
+  "Sistemas legados mantidos ao lado de módulos novos, com compatibilidade no build e no release.": {
+    pt: "Sistemas legados mantidos ao lado de módulos novos, com compatibilidade no build e no release.",
+    en: "Legacy systems maintained alongside new modules, keeping build and release compatibility.",
+    es: "Sistemas heredados mantenidos junto a módulos nuevos, con compatibilidad en el build y el release.",
+  },
+  "Engenheiro de Software na XP Inc., em São Paulo, no modelo híbrido.": {
+    pt: "Engenheiro de Software na XP Inc., em São Paulo, no modelo híbrido.",
+    en: "Software Engineer at XP Inc. in São Paulo, in a hybrid role.",
+    es: "Ingeniero de software en XP Inc., en São Paulo, en modalidad híbrida.",
+  },
+  "Atuação na área Digital Empresas.": {
+    pt: "Atuação na área Digital Empresas.",
+    en: "Worked in the Digital Empresas (business digital) area.",
+    es: "Trabajo en el área Digital Empresas.",
+  },
+  "Duas squads — Sustentação e FastTrack — em sistemas de prevenção a crimes financeiros.": {
+    pt: "Duas squads — Sustentação e FastTrack — em sistemas de prevenção a crimes financeiros.",
+    en: "Two squads — Sustentação and FastTrack — on financial crime prevention systems.",
+    es: "Dos equipos — Sustentação y FastTrack — en sistemas de prevención de delitos financieros.",
+  },
+  "Suporte às áreas de onboarding e transacional; projetos de alta prioridade entregues na FastTrack.": {
+    pt: "Suporte às áreas de onboarding e transacional; projetos de alta prioridade entregues na FastTrack.",
+    en: "Support for onboarding and transactional teams; high-priority projects delivered at FastTrack.",
+    es: "Apoyo a las áreas de incorporación y transacciones; proyectos prioritarios entregados en FastTrack.",
+  },
+  "C#, .NET e Angular em microsserviços nas nuvens Azure e AWS.": {
+    pt: "C#, .NET e Angular em microsserviços nas nuvens Azure e AWS.",
+    en: "C#, .NET, and Angular in microservices on Azure and AWS.",
+    es: "C#, .NET y Angular en microservicios en las nubes Azure y AWS.",
+  },
+  "Mensageria e dados com Kafka, RabbitMQ, DynamoDB, Redis e Athena.": {
+    pt: "Mensageria e dados com Kafka, RabbitMQ, DynamoDB, Redis e Athena.",
+    en: "Messaging and data with Kafka, RabbitMQ, DynamoDB, Redis, and Athena.",
+    es: "Mensajería y datos con Kafka, RabbitMQ, DynamoDB, Redis y Athena.",
+  },
+  "Docker e Rancher, testes unitários e de carga, CI/CD e monitoramento com Splunk e Datadog.": {
+    pt: "Docker e Rancher, testes unitários e de carga, CI/CD e monitoramento com Splunk e Datadog.",
+    en: "Docker and Rancher, unit and load testing, CI/CD, and monitoring with Splunk and Datadog.",
+    es: "Docker y Rancher, pruebas unitarias y de carga, CI/CD y monitorización con Splunk y Datadog.",
+  },
+  "Soluções em C#, .NET, APIs REST e PL/SQL, desenvolvidas e mantidas.": {
+    pt: "Soluções em C#, .NET, APIs REST e PL/SQL, desenvolvidas e mantidas.",
+    en: "Solutions in C#, .NET, REST APIs, and PL/SQL, developed and maintained.",
+    es: "Soluciones en C#, .NET, API REST y PL/SQL, desarrolladas y mantenidas.",
+  },
+  "Troubleshooting de sistemas críticos e análise de logs no GCP.": {
+    pt: "Troubleshooting de sistemas críticos e análise de logs no GCP.",
+    en: "Troubleshooting of critical systems and log analysis in GCP.",
+    es: "Resolución de problemas en sistemas críticos y análisis de registros en GCP.",
+  },
+  "Integrações configuradas e atuação com Oracle, PostgreSQL e MongoDB.": {
+    pt: "Integrações configuradas e atuação com Oracle, PostgreSQL e MongoDB.",
+    en: "Integrations configured; work with Oracle, PostgreSQL, and MongoDB.",
+    es: "Integraciones configuradas y trabajo con Oracle, PostgreSQL y MongoDB.",
+  },
+  "Incidentes administrados no Jira, com colaboração com equipes técnicas e clientes.": {
+    pt: "Incidentes administrados no Jira, com colaboração com equipes técnicas e clientes.",
+    en: "Jira incidents managed, collaborating with technical teams and clients.",
+    es: "Incidentes gestionados en Jira, en colaboración con equipos técnicos y clientes.",
+  },
+  "Suporte técnico a usuários VIP e ao ambiente fabril de alta prioridade.": {
+    pt: "Suporte técnico a usuários VIP e ao ambiente fabril de alta prioridade.",
+    en: "Technical support for VIP users and a high-priority manufacturing environment.",
+    es: "Soporte técnico a usuarios VIP y a un entorno de fábrica de alta prioridad.",
+  },
+  "Chamados e incidentes gerenciados com ServiceNow e Remedy.": {
+    pt: "Chamados e incidentes gerenciados com ServiceNow e Remedy.",
+    en: "Tickets and incidents managed with ServiceNow and Remedy.",
+    es: "Solicitudes e incidentes gestionados con ServiceNow y Remedy.",
+  },
+  "Práticas ITIL, diagnóstico técnico e problem management.": {
+    pt: "Práticas ITIL, diagnóstico técnico e problem management.",
+    en: "ITIL practices, technical diagnostics, and problem management.",
+    es: "Prácticas ITIL, diagnóstico técnico y gestión de problemas.",
+  },
+  "Priorização adequada e comunicação clara com as áreas envolvidas.": {
+    pt: "Priorização adequada e comunicação clara com as áreas envolvidas.",
+    en: "Sound prioritization and clear communication with stakeholders.",
+    es: "Priorización adecuada y comunicación clara con las áreas involucradas.",
+  },
+  'Setembro 2025 - Outubro 2026': { pt: 'Setembro 2025 - Outubro 2026', en: 'September 2025 - October 2026', es: 'Septiembre de 2025 - octubre de 2026' },
+
 };
 
 @Injectable({ providedIn: 'root' })

@@ -17,7 +17,11 @@ function experienceMarkdown(lang) {
   return profile.experience
     .map((item) => {
       const lines = [`- **${item.role[lang]}** · ${item.company} _(${item.period[lang]})_`];
-      if (item.description) lines.push(`  ${item.description[lang]}`);
+      if (item.highlights?.[lang]?.length) {
+        for (const bullet of item.highlights[lang]) lines.push(`  - ${bullet}`);
+      } else if (item.description) {
+        lines.push(`  ${item.description[lang]}`);
+      }
       return lines.join('\n');
     })
     .join('\n');
