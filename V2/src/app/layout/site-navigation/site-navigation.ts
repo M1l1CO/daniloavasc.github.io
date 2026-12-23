@@ -15,6 +15,7 @@ type NavigationSection =
   | 'skills'
   | 'education'
   | 'awards'
+  | 'projects'
   | 'recommendations'
   | 'interests';
 
@@ -35,6 +36,7 @@ export class SiteNavigation implements AfterViewInit, OnDestroy {
     'education',
     'skills',
     'awards',
+    'projects',
     'recommendations',
     'interests',
   ];

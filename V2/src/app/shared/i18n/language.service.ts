@@ -44,6 +44,7 @@ const translations: Record<string, Translation> = {
   Educação: { pt: 'Educação', en: 'Education', es: 'Educación' },
   Habilidades: { pt: 'Habilidades', en: 'Skills', es: 'Habilidades' },
   Cursos: { pt: 'Cursos', en: 'Courses', es: 'Cursos' },
+  Projetos: { pt: 'Projetos', en: 'Projects', es: 'Proyectos' },
   Recomendações: { pt: 'Recomendações', en: 'Recommendations', es: 'Recomendaciones' },
   Interesses: { pt: 'Interesses', en: 'Interests', es: 'Intereses' },
   HOME: { pt: 'HOME', en: 'HOME', es: 'INICIO' },

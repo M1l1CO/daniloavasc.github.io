@@ -6,6 +6,7 @@ import { Courses } from './sections/courses/courses';
 import { Education } from './sections/education/education';
 import { Experience } from './sections/experience/experience';
 import { Interests } from './sections/interests/interests';
+import { Projects } from './sections/projects/projects';
 import { Recommendations } from './sections/recommendations/recommendations';
 import { Skills } from './sections/skills/skills';
 
@@ -26,6 +27,7 @@ interface BackgroundParticle {
     Skills,
     Interests,
     Courses,
+    Projects,
     Recommendations,
   ],
   selector: 'app-root',
