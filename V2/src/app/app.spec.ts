@@ -298,7 +298,7 @@ describe('App', () => {
       'Banco ASA',
     );
     expect(cards[0].querySelector('.company-role-label')?.textContent?.trim()).toBe(
-      'Engenheiro de software sênior',
+      'Desenvolvedor Full Stack Sênior',
     );
     expect(cards[0].querySelector('.experience-current-badge')?.textContent?.trim()).toBe('Atual');
     expect(cards[1].querySelector('.experience-current-badge')).toBeNull();
