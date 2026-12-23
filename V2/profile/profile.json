@@ -47,14 +47,19 @@
     {
       "company": "Banco ASA",
       "role": {
-        "pt": "Engenheiro de software sênior",
-        "en": "Senior Software Engineer",
-        "es": "Ingeniero de software sénior"
+        "pt": "Desenvolvedor Full Stack Sênior",
+        "en": "Senior Full Stack Developer",
+        "es": "Desarrollador full stack sénior"
       },
       "period": {
-        "pt": "Atual",
-        "en": "Current",
-        "es": "Actual"
+        "pt": "Outubro 2026 - Atual",
+        "en": "October 2026 - Current",
+        "es": "Octubre de 2026 - Actualidad"
+      },
+      "description": {
+        "pt": "Atuo em sistemas de crédito e operações financeiras, do backend ao frontend, com APIs .NET (Dapper e SQL Server), Angular e integração entre serviços, mantendo sistemas legados ao lado de módulos novos. Padronizei validações e mensagens reutilizáveis nos fluxos de propostas de crédito, criei um catálogo de códigos de recusa com log estruturado e runbook de suporte, escrevi testes automatizados e cenários para QA e atuo com pipelines no Azure DevOps, releases e deploy em Kubernetes, com foco em operabilidade e redução de retrabalho.",
+        "en": "I work on credit and financial-operations systems, from backend to frontend, with .NET APIs (Dapper and SQL Server), Angular, and service integration, maintaining legacy systems alongside new modules. I standardized reusable validations and messages in credit-proposal flows, created a refusal-code catalog with structured logging and a support runbook, wrote automated tests and QA scenarios, and work with Azure DevOps pipelines, releases, and Kubernetes deployments, focusing on operability and reducing rework.",
+        "es": "Trabajo en sistemas de crédito y operaciones financieras, del backend al frontend, con API .NET (Dapper y SQL Server), Angular e integración entre servicios, manteniendo sistemas heredados junto a módulos nuevos. Estandaricé validaciones y mensajes reutilizables en los flujos de propuestas de crédito, creé un catálogo de códigos de rechazo con registro estructurado y runbook de soporte, escribí pruebas automatizadas y escenarios para QA y trabajo con pipelines en Azure DevOps, releases y despliegue en Kubernetes, con foco en la operabilidad y la reducción del retrabajo."
       }
     },
     {

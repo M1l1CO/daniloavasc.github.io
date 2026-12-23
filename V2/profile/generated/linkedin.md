@@ -18,7 +18,8 @@ Engenheiro de software com experiência em aplicações financeiras, microsservi
 
 **Experiência:**
 
-- **Engenheiro de software sênior** · Banco ASA _(Atual)_
+- **Desenvolvedor Full Stack Sênior** · Banco ASA _(Outubro 2026 - Atual)_
+  Atuo em sistemas de crédito e operações financeiras, do backend ao frontend, com APIs .NET (Dapper e SQL Server), Angular e integração entre serviços, mantendo sistemas legados ao lado de módulos novos. Padronizei validações e mensagens reutilizáveis nos fluxos de propostas de crédito, criei um catálogo de códigos de recusa com log estruturado e runbook de suporte, escrevi testes automatizados e cenários para QA e atuo com pipelines no Azure DevOps, releases e deploy em Kubernetes, com foco em operabilidade e redução de retrabalho.
 - **Engenheiro de software** · XP Inc. _(Setembro 2025 - Período a confirmar)_
   Atuei como Engenheiro de Software na XP Inc., em São Paulo, no modelo híbrido.
 - **Desenvolvedor de Software Pleno** · Banco BTG Pactual _(Novembro 2023 - Setembro 2025)_
@@ -42,7 +43,8 @@ Software engineer experienced in financial applications, microservices, and crim
 
 **Experiência:**
 
-- **Senior Software Engineer** · Banco ASA _(Current)_
+- **Senior Full Stack Developer** · Banco ASA _(October 2026 - Current)_
+  I work on credit and financial-operations systems, from backend to frontend, with .NET APIs (Dapper and SQL Server), Angular, and service integration, maintaining legacy systems alongside new modules. I standardized reusable validations and messages in credit-proposal flows, created a refusal-code catalog with structured logging and a support runbook, wrote automated tests and QA scenarios, and work with Azure DevOps pipelines, releases, and Kubernetes deployments, focusing on operability and reducing rework.
 - **Software Engineer** · XP Inc. _(September 2025 - End date to be confirmed)_
   Worked as a Software Engineer at XP Inc. in São Paulo in a hybrid role.
 - **Mid-level Software Developer** · Banco BTG Pactual _(November 2023 - September 2025)_
@@ -66,7 +68,8 @@ Ingeniero de software con experiencia en aplicaciones financieras, microservicio
 
 **Experiência:**
 
-- **Ingeniero de software sénior** · Banco ASA _(Actual)_
+- **Desarrollador full stack sénior** · Banco ASA _(Octubre de 2026 - Actualidad)_
+  Trabajo en sistemas de crédito y operaciones financieras, del backend al frontend, con API .NET (Dapper y SQL Server), Angular e integración entre servicios, manteniendo sistemas heredados junto a módulos nuevos. Estandaricé validaciones y mensajes reutilizables en los flujos de propuestas de crédito, creé un catálogo de códigos de rechazo con registro estructurado y runbook de soporte, escribí pruebas automatizadas y escenarios para QA y trabajo con pipelines en Azure DevOps, releases y despliegue en Kubernetes, con foco en la operabilidad y la reducción del retrabajo.
 - **Ingeniero de software** · XP Inc. _(Septiembre de 2025 - Período por confirmar)_
   Trabajé como ingeniero de software en XP Inc., en São Paulo, en modalidad híbrida.
 - **Desarrollador de software semisenior** · Banco BTG Pactual _(Noviembre de 2023 - septiembre de 2025)_
