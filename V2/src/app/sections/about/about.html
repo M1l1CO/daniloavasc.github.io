@@ -156,15 +156,15 @@
               <i class="fab fa-github" aria-hidden="true"></i>
             </a>
           </div>
-          <button
+          <a
             class="profile-action profile-action--resume"
-            type="button"
-            [title]="'Gera o currículo na janela de impressão' | translate"
-            (click)="downloadResume()"
+            href="curriculo-danilo-vasconcellos.pdf"
+            download
+            [title]="'Baixa o currículo em PDF (formato ATS)' | translate"
           >
             <i class="fas fa-file-pdf" aria-hidden="true"></i>
-            {{ 'Gerar currículo em PDF' | translate }}
-          </button>
+            {{ 'Baixar currículo (PDF)' | translate }}
+          </a>
         </div>
       </div>
     </div>

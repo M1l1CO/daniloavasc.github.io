@@ -37,6 +37,23 @@ local, resumo, experiência, habilidades, links, foto e imagem de compartilhamen
   texto de `linkedin.md` (também disponível como artefato do workflow) e envie
   a foto manualmente. A foto do GitHub também é trocada manualmente.
 
+## Currículo em PDF (ATS)
+
+O botão **Baixar currículo (PDF)** entrega `curriculo-danilo-vasconcellos.pdf`,
+gerado a partir da mesma fonte do site (`profile/profile.json`) por
+`scripts/generate-resume-pdf.mjs` (Node, sem dependências), em formato
+validado em parser ATS
+(seções, cargos e datas em inglês; descrições em português).
+
+- O gerador roda sozinho antes de `npm run build` e `npm start`
+  (`prebuild`/`prestart`), escrevendo em `public/`; no deploy ele entra no
+  build publicado sem passo extra no workflow. O PDF não é versionado
+  (está no `.gitignore`).
+- Para gerar avulso: `npm run resume:pdf`.
+- Textos fixos do PDF (headline, resumo, projeto, formação, skills) e os
+  cargos/datas em inglês por empresa ficam no próprio script; nome e
+  experiências (empresa e descrição) vêm de `profile.json`.
+
 ## Analytics de visitas
 
 O Cloudflare Web Analytics está configurado em `src/index.html` usando o JS
